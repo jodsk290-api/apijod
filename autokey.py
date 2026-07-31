@@ -428,7 +428,7 @@ if __name__ == "__main__":
     print("=" * 60)
     
     try:
-        app.run(host="0.0.0.0", port=4003, debug=False)
+        app.run(host="0.0.0.0", port=5003, debug=False)
     except Exception as e:
         print(f"\n❌ Failed to start server: {e}")
         print("💡 Try changing the port or running as Administrator")
